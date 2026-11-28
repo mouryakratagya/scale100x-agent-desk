@@ -21,7 +21,10 @@ const RETRY_DELAYS = [2000, 5000]
 const REQUEST_TIMEOUT = 120000
 
 app.use(cors({
-  origin: 'http://localhost:5173'
+  origin: [
+    'http://localhost:5173',
+    'https://scale100x-agent-desk.vercel.app'
+  ]
 }))
 
 app.use(express.json({ limit: '1mb' }))
